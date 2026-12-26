@@ -1,6 +1,11 @@
-# Internet Download Manager 2026
-
-Download accelerator for Windows with dynamic segmentation, video grabber, resume and scheduler
+<p align="center"><img src="screenshots/logo.png" alt="Internet Download Manager 2026 logo" width="96"></p>
+<h1 align="center">Internet Download Manager 2026</h1>
+<p align="center">Download accelerator for Windows with dynamic segmentation, video grabber, resume and scheduler</p>
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
+  <img alt="Version" src="https://img.shields.io/badge/version-6.43.21-informational">
+</p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -63,25 +68,40 @@ After that just click a download link or a video player button. IDM takes over, 
 
 ## FAQ
 
-### Is IDM 2026 free to try?
+<details>
+<summary>Is IDM 2026 free to try?</summary>
 
 Tonec ships a 30-day trial of the full build. After it expires you buy a license, or evaluate it again under the vendor's rules. This repository carries an independent build and does not host the official installer.
 
-### Does IDM support Windows 11?
+</details>
+
+<details>
+<summary>Does IDM support Windows 11?</summary>
 
 Yes. Version 6.43 Build 21 runs on Windows 7 through Windows 11 in 32-bit and 64-bit editions, with dark theme support on newer builds.
 
-### Which browsers work with IDM?
+</details>
+
+<details>
+<summary>Which browsers work with IDM?</summary>
 
 Chrome, Edge, Firefox and Opera are covered by the IDM Integration Module. Internet Explorer, Safari and Maxthon are supported natively. Without the extension, IDM can still catch links through clipboard monitoring.
 
-### Can IDM download YouTube and other streaming videos?
+</details>
+
+<details>
+<summary>Can IDM download YouTube and other streaming videos?</summary>
 
 IDM shows its download panel on many sites that stream video over HTTP(S). The 6.43 series added MP4 capture next to TS and faster conversion, but it depends on how each site delivers media.
 
-### How much faster are downloads with multi-connection mode?
+</details>
+
+<details>
+<summary>How much faster are downloads with multi-connection mode?</summary>
 
 Tonec advertises up to 8x with dynamic segmentation. Real gains depend on your link, the server's per-connection limits and the connection count set in Options, then Connection.
+
+</details>
 
 ## Notes
 
