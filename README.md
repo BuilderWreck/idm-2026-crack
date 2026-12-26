@@ -2,7 +2,9 @@
 
 Download accelerator for Windows with dynamic segmentation, video grabber, resume and scheduler
 
-[![Install on Windows](screenshots/btn_download.png)](#)
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 Internet Download Manager 2026 is the current Windows build of Tonec's download accelerator, version 6.43 Build 21, signed off on 19 December 2026. It splits each transfer into segments, resumes broken downloads, and hooks into browsers through the IDM Integration Module so files get caught without extra clicks.
 
@@ -19,6 +21,10 @@ This package is an independent build assembled by maintainers, not a Tonec relea
 ![IDM download progress dialog showing segmented connections and speed](screenshots/idm_progress.png)
 
 ![IDM Scheduler window with queues and timed download settings](screenshots/idm_scheduler.png)
+
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## What's inside
 
@@ -80,6 +86,10 @@ Tonec advertises up to 8x with dynamic segmentation. Real gains depend on your l
 ## Notes
 
 This repository ships an independent build, not a Tonec release, and nothing here is endorsed by Tonec. Product names and logos stay with their owners. The package is provided as is, without warranty.
+
+<p align="center">
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+</p>
 
 ## License
 
