@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Internet Download Manager 2026 logo" width="96"></p>
 <h1 align="center">Internet Download Manager 2026</h1>
 <p align="center">Download accelerator for Windows with dynamic segmentation, video grabber, resume and scheduler</p>
+<p align="center"><b>Internet Download Manager 2026 6.43.21 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -102,6 +103,14 @@ IDM shows its download panel on many sites that stream video over HTTP(S). The 6
 Tonec advertises up to 8x with dynamic segmentation. Real gains depend on your link, the server's per-connection limits and the connection count set in Options, then Connection.
 
 </details>
+
+<details>
+<summary>Where can I download Internet Download Manager 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Internet Download Manager 2026 6.43.21 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: idm 2026 free download, idm 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
