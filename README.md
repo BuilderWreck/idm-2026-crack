@@ -1,7 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Internet Download Manager 2026 logo" width="96"></p>
 <h1 align="center">Internet Download Manager 2026</h1>
 <p align="center">Download accelerator for Windows with dynamic segmentation, video grabber, resume and scheduler</p>
-<p align="center"><b>Internet Download Manager 2026 6.43.21 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
+<p align="center"><b>Internet Download Manager 2026 6.43.21 — free download for Windows 10/11 (full version crack, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -129,7 +129,7 @@ This repository ships an independent build, not a Tonec release, and nothing her
 </p>
 
 
-*Search tags: idm 2026 · idm 2026 free download · idm 2026 full version · idm 2026 offline installer · idm 2026 windows 11 · idm 2026 windows 10 · idm 2026 setup · idm 2026 x64*
+*Search tags: idm 2026 · idm 2026 free download · idm 2026 full version · idm 2026 offline installer · idm 2026 windows 11 · idm 2026 windows 10 · idm 2026 setup · idm 2026 x64 · idm 2026 crack*
 
 ## Credits
 
