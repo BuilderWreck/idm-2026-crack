@@ -36,7 +36,6 @@ This package is an independent build assembled by maintainers, not a Tonec relea
 
 ## Features
 
-
 - **Segmentation** happens during the transfer, not just before it. As connections free up, IDM halves the largest remaining segment, which is how it reaches its advertised 8x. If a download dies mid-way, from a dropped connection, reboot or power loss, it resumes from the exact byte it stopped at.
 - The Integration Module hands transfers over from Chrome, Edge, Firefox, Opera and others, and can catch downloads from any application. On supported sites a floating button appears on video players. Version 6.43 grabs MP4 alongside TS, detects 4K and 8K streams better, and converts TS to MP4 or MKV straight to the final file.
 - **Scheduler and** queues run once or on a schedule, start and stop at set hours, cap bandwidth by quota, and can shut down or disconnect the PC when a batch ends. The site grabber spiders filtered sets of files and re-syncs them on a schedule. The UI is skinnable, has a dark theme and covers Russian, English and dozens of other languages. IDM can also launch your antivirus scanner when a download finishes, and speaks HTTP, HTTPS, FTP and MMS.
@@ -119,7 +118,6 @@ Use the download button on this page — it opens the Internet Download Manager 
 
 </details>
 
-
 ## Notes
 
 This repository ships an independent build, not a Tonec release, and nothing here is endorsed by Tonec. Product names and logos stay with their owners. The package is provided as is, without warranty.
@@ -127,9 +125,6 @@ This repository ships an independent build, not a Tonec release, and nothing her
 <p align="center">
   <a href="https://software-expert.cc/download_idm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: idm 2026 · idm 2026 free download · idm 2026 full version · idm 2026 offline installer · idm 2026 windows 11 · idm 2026 windows 10 · idm 2026 setup · idm 2026 x64 · idm 2026 crack*
 
 ## Credits
 
