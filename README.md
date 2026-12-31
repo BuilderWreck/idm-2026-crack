@@ -1,5 +1,5 @@
 <p align="center"><img src="screenshots/logo.png" alt="Internet Download Manager 2026 logo" width="96"></p>
-<h1 align="center">Internet Download Manager 2026</h1>
+<h1 align="center">IDM 6.43.21 for Windows 10 and 11 — Installer, browser integration and first download</h1>
 <p align="center">Download accelerator for Windows with dynamic segmentation, video grabber, resume and scheduler</p>
 <p align="center"><b>Internet Download Manager 2026 6.43.21 — free download for Windows 10/11 (full version crack, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
@@ -9,6 +9,8 @@
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://www.internetdownloadmanager.com/download.html">internetdownloadmanager.com/download.html</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_idm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -49,7 +51,7 @@ This package is an independent build assembled by maintainers, not a Tonec relea
 
 ## How to install
 
-Press the download button and save the small Windows installer from the landing page. Run setup, accept the default folder or choose your own, and let the wizard close open browsers before installing.
+Open the official download page and save the small Windows installer from the landing page. Run setup, accept the default folder or choose your own, and let the wizard close open browsers before installing.
 
 On first start open Options, then General, and confirm which file types IDM should intercept. Leave automatic browser integration on. Install the IDM Integration Module from your browser's extension store.
 
@@ -114,7 +116,21 @@ Tonec advertises up to 8x with dynamic segmentation. Real gains depend on your l
 <details>
 <summary>Where can I download Internet Download Manager 2026 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the Internet Download Manager 2026 6.43.21 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: idm 2026 free download, idm 2026 download for Windows.
+The official internetdownloadmanager.com site lists the current 6.43 build and the 30-day trial. Download the installer there, read the change log on the news page and compare the file size with the page listing. Install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>Why does IDM not catch downloads in Chrome?</summary>
+
+Install the IDM Integration Module from the Chrome Web Store and restart the browser. If it is already installed, open IDM → Options → General and press the Chrome button under the browser integration area, then check the extensions page in Chrome.
+
+</details>
+
+<details>
+<summary>How do I move my IDM queue to another PC?</summary>
+
+Copy the folder with the queued temporary files (Options → Save to) plus the task list export from Tasks → Export. Without the .part files IDM cannot resume unfinished downloads.
 
 </details>
 
