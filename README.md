@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_idm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_idm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Internet Download Manager 2026 is the current Windows build of Tonec's download accelerator, version 6.43 Build 21, signed off on 19 December 2026. It splits each transfer into segments, resumes broken downloads, and hooks into browsers through the IDM Integration Module so files get caught without extra clicks.
@@ -31,7 +31,7 @@ This package is an independent build assembled by maintainers, not a Tonec relea
 ![IDM Scheduler window with queues and timed download settings](screenshots/idm-2026-3.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_idm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_idm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -123,7 +123,7 @@ Use the download button on this page — it opens the Internet Download Manager 
 This repository ships an independent build, not a Tonec release, and nothing here is endorsed by Tonec. Product names and logos stay with their owners. The package is provided as is, without warranty.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_idm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_idm-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
