@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Internet Download Manager 2026 troubleshooting</title>
-<meta name="description" content="Common fixes for Internet Download Manager 2026.">
+<title>IDM does not start downloads or files stay at 0%</title>
+<meta name="description" content="Check the browser extension, software conflict mode and the destination disk before changing IDM options.">
 <link rel="canonical" href="https://builderwreck.github.io/idm-2026-crack/troubleshooting.html">
 <style>
 :root{color-scheme:light}
@@ -32,8 +32,21 @@ ul.guides li{margin:.45rem 0}
 <div class="paper">
 <nav><a href="index.html"><strong>Internet Guide</strong></a><a href="https://github.com/BuilderWreck/idm-2026-crack">View on GitHub</a></nav>
 <main>
-<h1>Internet Download Manager 2026 troubleshooting</h1>
-<p>Check the <a href="faq.html">FAQ</a> and the official sources.</p>
+<h1>IDM does not start downloads or files stay at 0%</h1>
+<p class="lead">Common checks for Internet Download Manager 2026 on Windows. Change one setting at a time and note the original value so you can roll back.</p>
+<h2>1. IDM does not take over downloads in the browser</h2>
+<p>Install the IDM Integration Module extension and restart the browser. In IDM → Options → General press the button for your browser to register the extension again. Check that the extension is enabled on the extensions page.</p>
+<h2>2. A download stalls at 0% or fails with a connection error</h2>
+<p>Test the same URL in the browser directly. In IDM → Options → Connection set a different connection type or lower the maximum number of connections. Some servers limit segments; try 4 connections instead of 8.</p>
+<h2>3. IDM cannot save files to a location</h2>
+<p>Check Options → Save to: the category folder must exist and be writable. Temporary files also need free space on the same drive; change the temporary directory in Options → General.</p>
+<h2>4. Video from a streaming site is not offered</h2>
+<p>Start playing the video briefly first, the capture prompt appears near the player on supported sites. Streaming protocols that use protected segments (DRM) are not supported by a download manager.</p>
+<h2>5. A freshly downloaded installer is blocked by antivirus</h2>
+<p>Verify the SHA-256 checksum published on the news page before running it. Add an exclusion only if you trust the file and the publisher; for the official build the hash check is enough.</p>
+<h2>6. How to uninstall IDM and clean the registry</h2>
+<p>Uninstall IDM from Settings → Apps; the queue and options live in %APPDATA%\IDM. Remove that folder if you do not plan to reinstall, and remove the Integration Module from the browser&#x27;s extensions page.</p>
+<p>See also <a href="faq.html">FAQ</a> · <a href="install.html">installation</a> · <a href="index.html">all guides</a></p>
 </main>
 <footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/BuilderWreck/idm-2026-crack">Repository</a> · <a href="index.html">Home</a></footer>
 </div>
